@@ -1,0 +1,7 @@
+[
+  { "id": 1, "brand": "Aquafina", "size": "500ml", "material": "Plastic", "price": 20, "weight": 25, "lifespan": 0, "suitableFor": ["Cold"], "image": "https://via.placeholder.com/100x200?text=Aquafina" },
+  { "id": 2, "brand": "Kinley", "size": "1L", "material": "Plastic", "price": 30, "weight": 40, "lifespan": 0, "suitableFor": ["Cold"], "image": "https://via.placeholder.com/100x200?text=Kinley" },
+  { "id": 3, "brand": "Mum", "size": "1.5L", "material": "Plastic", "price": 40, "weight": 55, "lifespan": 0, "suitableFor": ["Cold"], "image": "https://via.placeholder.com/100x200?text=Mum" },
+  { "id": 4, "brand": "Klean Kanteen", "size": "750ml", "material": "Stainless Steel", "price": 1200, "weight": 300, "lifespan": 7, "suitableFor": ["Hot", "Cold"], "image": "https://via.placeholder.com/100x200?text=Klean+Kanteen" },
+  { "id": 5, "brand": "Milton", "size": "1L", "material": "Copper", "price": 1500, "weight": 350, "lifespan": 6, "suitableFor": ["Cold"], "image": "https://via.placeholder.com/100x200?text=Milton" }
+]
